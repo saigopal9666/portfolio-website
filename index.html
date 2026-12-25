@@ -3,685 +3,369 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sai Gopal Mayur Malladi — Data Engineer | Microsoft Fabric, Azure & Databricks</title>
-  <meta name="description" content="Portfolio of Sai Gopal Mayur Malladi — Data Engineer (MCA) building Medallion Lakehouse pipelines, PySpark workflows, Metric Views, and Semantic/Ontology layers across Databricks Serverless, Microsoft Fabric, and Azure." />
+  <title>Sai Gopal Mayur Malladi — Data Engineer</title>
+  <meta name="description" content="Data Engineer specializing in Databricks Serverless, Microsoft Fabric, Azure Data Factory, Delta Lake Medallion pipelines, and AI semantic architectures." />
   <link rel="canonical" href="https://saigopal-mayur.vercel.app/" />
+  <meta property="og:title" content="Sai Gopal Mayur Malladi — Data Engineer" />
+  <meta property="og:description" content="Data. Engineered. Interactive 3D Lakehouse architecture portfolio across Databricks Serverless, Microsoft Fabric, Azure & AI." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://saigopal-mayur.vercel.app/" />
-  <meta property="og:title" content="Sai Gopal Mayur Malladi — Data Engineer" />
-  <meta property="og:description" content="Medallion Lakehouse pipelines, PySpark, Delta Lake, Microsoft Fabric IQ Ontology, and Databricks Serverless." />
-  <meta name="theme-color" content="#050811" />
-
+  <meta property="og:image" content="https://saigopal-mayur.vercel.app/assets/routepulse-exploded.jpg" />
+  <meta name="theme-color" content="#000000" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="grid-backdrop" aria-hidden="true"></div>
-  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
-
-  <!-- Navigation -->
-  <header class="navbar" id="top">
-    <div class="container nav-wrap">
-      <a href="#top" class="brand" aria-label="Sai Gopal Mayur Home">
-        <span class="brand-mark">SGM</span>
-        <span>Sai Gopal Mayur</span>
-        <span class="brand-role">/ Data Engineer</span>
-      </a>
+  <!-- Ultra-minimal Apple-inspired top navigation -->
+  <header class="nav" id="top-nav">
+    <div class="nav-inner">
+      <a href="#overview" class="nav-brand" aria-label="Sai Gopal Mayur Malladi Home">MAYUR</a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#architecture" class="nav-link active">Architecture</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#playground" class="nav-link">SQL Lab</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#writing" class="nav-link">Writing</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#overview">Overview</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#experience">Credentials</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="btn btn-secondary btn-sm">Download CV</a>
-        <a href="#contact" class="btn btn-primary btn-sm">Hire / Connect</a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <span class="nav-tag">DP-700 Candidate</span>
+        <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="pill-cta pill-cta-sm">Resume</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-drawer" id="mobileDrawer">
-    <a href="#architecture">Architecture Lab</a>
-    <a href="#projects">Projects</a>
-    <a href="#playground">SQL &amp; PySpark Lab</a>
-    <a href="#skills">Technical Skills</a>
-    <a href="#experience">Experience &amp; Education</a>
-    <a href="#writing">Technical Writing &amp; PDFs</a>
-    <a href="#contact">Contact</a>
-    <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" style="color:#38bdf8;font-weight:700;">Download CV (PDF)</a>
+  <!-- Full-screen mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#overview" class="mobile-link">Overview</a>
+    <a href="#architecture" class="mobile-link">Architecture</a>
+    <a href="#experience" class="mobile-link">Credentials</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="pill-cta">Download Resume</a>
   </div>
 
   <main>
-    <!-- Hero -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="status-pill reveal">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Open to 0–2 YOE Data &amp; Analytics Engineering Roles · India / Remote / Visa Relocation</span>
-          </div>
+    <!-- SCROLLYTELLING STAGE: Sticky 3D Lakehouse Core (0% -> 100%) -->
+    <section id="overview" class="scrolly-stage" aria-label="Interactive 3D Lakehouse Core">
+      <div class="scrolly-sticky">
+        <!-- Studio Ambient Void & Three.js WebGL Layer -->
+        <div class="void-glow" aria-hidden="true"></div>
+        <canvas id="lakehouse-webgl" class="webgl-canvas" aria-hidden="true"></canvas>
 
-          <h1 class="hero-title reveal">
-            Building Governed <span class="text-grad">Lakehouses</span> &amp; Semantic Layers.
-          </h1>
+        <!-- Synchronized Studio 3D Hardware Visual Layers -->
+        <div class="studio-stage" id="studio-stage" aria-hidden="true">
+          <img src="assets/core-assembled.jpg" alt="" class="studio-layer" id="layer-assembled" />
+          <img src="assets/medallion-rings.jpg" alt="" class="studio-layer" id="layer-rings" />
+          <img src="assets/routepulse-exploded.jpg" alt="" class="studio-layer" id="layer-exploded" />
+          <img src="assets/fabric-layers.jpg" alt="" class="studio-layer" id="layer-semantic" />
+        </div>
 
-          <p class="hero-sub reveal">
-            I'm <strong>Sai Gopal Mayur Malladi</strong> (MCA, JNTUK). I engineer end-to-end <strong>Bronze–Silver–Gold</strong> pipelines using <strong>Databricks Serverless</strong>, <strong>Microsoft Fabric</strong>, <strong>Azure Data Factory</strong>, and governed <strong>Unity / Fabric IQ Ontologies</strong> so BI teams and AI agents read trusted metrics.
+        <!-- Beat 1 (0–18%): Assembled Hero — Left copy matching Sony XM6 opening -->
+        <article class="story-beat story-beat-left is-active" data-beat="0">
+          <div class="beat-scrim"></div>
+          <p class="beat-eyebrow">Sai Gopal Mayur Malladi · Data Engineer</p>
+          <h1 class="display-title">Data.<br />Engineered.</h1>
+          <p class="beat-copy">
+            Azure, Databricks Serverless, and Microsoft Fabric Lakehouse pipelines designed from raw ingestion to governed AI insight.
           </p>
+        </article>
 
-          <div class="hero-badges reveal">
-            <span class="cred-chip accent-amber">Databricks Serverless · Auto Loader</span>
-            <span class="cred-chip accent-cyan">Microsoft Fabric · OneLake</span>
-            <span class="cred-chip accent-teal">DP-700 Candidate</span>
-            <span class="cred-chip">Germany Anabin H+ / A5</span>
+        <!-- Beat 2 (18–45%): Precision Bronze Capture -->
+        <article class="story-beat story-beat-left" data-beat="1">
+          <div class="beat-scrim"></div>
+          <p class="beat-eyebrow">01 · Bronze Layer</p>
+          <h2 class="display-title">Precision-engineered<br /><span class="muted">for clarity.</span></h2>
+          <p class="beat-copy">
+            Schema-enforced Auto Loader streams and Key Vault Managed Identity pipelines capture incremental sources with zero duplication.
+          </p>
+        </article>
+
+        <!-- Beat 3 (45–72%): Center Explosion — Exact match to "Engineered for Silence." -->
+        <article class="story-beat story-beat-center" data-beat="2">
+          <div class="beat-scrim beat-scrim-center"></div>
+          <h2 class="display-title display-title-center">Engineered for Integrity.</h2>
+          <p class="beat-spec-line">
+            Delta MERGE · Quarantine Routing · SCD Type 2 · Watermarking
+          </p>
+        </article>
+
+        <!-- Beat 4 (72–88%): Gold Metric Views & Ontology -->
+        <article class="story-beat story-beat-right" data-beat="3">
+          <div class="beat-scrim"></div>
+          <p class="beat-eyebrow">02 · Semantic &amp; AI</p>
+          <h2 class="display-title">Semantic.<br /><span class="muted">Reimagined.</span></h2>
+          <p class="beat-copy">
+            Gold Metric Views, Unity Ontology, Microsoft Fabric IQ Ontology, and Genie AI turn governed tables into natural-language intelligence.
+          </p>
+        </article>
+
+        <!-- Beat 5 (88–100%): Finale CTA — Exact match to "Your World. Nothing Else." -->
+        <article class="story-beat story-beat-finale" data-beat="4">
+          <div class="beat-scrim beat-scrim-center"></div>
+          <h2 class="display-title display-title-center">
+            Raw Data.<br />Pure Signal.
+          </h2>
+          <p class="beat-sub-center">
+            MCA (JNTUK 2017) · Operations Data Coordinator (2018–2020) · Open to Global Data Engineering Roles.
+          </p>
+          <div class="beat-cta-row">
+            <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="pill-cta pill-cta-lg">Download Resume</a>
+            <a href="#architecture" class="text-link">Explore Architecture ›</a>
+          </div>
+        </article>
+
+        <!-- Bottom Discreet Chapter Scrub Dots & Scroll Prompt -->
+        <div class="scrolly-hud">
+          <div class="scroll-cue" id="scroll-cue">
+            <span>Scroll to disassemble</span>
+            <span class="scroll-line" aria-hidden="true"></span>
           </div>
 
-          <div class="hero-ctas reveal">
-            <a href="#projects" class="btn btn-primary">
-              <span>Explore Projects</span>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="btn btn-secondary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              <span>Download Resume</span>
-            </a>
-            <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
-            <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Medium ↗</a>
-          </div>
-
-          <div class="hero-meta-strip reveal">
-            <div class="hm-card">
-              <span class="hm-val">Bronze → Gold</span>
-              <span class="hm-lbl">Quarantine · MERGE · SCD Type 2</span>
-            </div>
-            <div class="hm-card">
-              <span class="hm-val">Ontology + AI</span>
-              <span class="hm-lbl">Unity Ontology · Genie · Fabric IQ</span>
-            </div>
-            <div class="hm-card">
-              <span class="hm-val">EN Fluent · JP N5</span>
-              <span class="hm-lbl">India · JP · DE · UK · FI Ready</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Animated Telemetry Architecture Panel -->
-        <aside class="hero-panel reveal" aria-label="Interactive Data Platform Preview">
-          <div class="panel-head">
-            <div class="platform-switch" role="tablist" aria-label="Switch platform blueprint">
-              <button type="button" class="plat-btn active" data-plat="databricks" role="tab" aria-selected="true">Databricks Serverless</button>
-              <button type="button" class="plat-btn" data-plat="fabric" role="tab" aria-selected="false">Microsoft Fabric</button>
-            </div>
-            <span class="panel-live-tag">
-              <span class="pulse-dot" style="width:6px;height:6px;"></span>
-              <span id="panelLabel">RoutePulse Stack</span>
-            </span>
-          </div>
-
-          <div class="flow-canvas" id="heroFlowCanvas"></div>
-
-          <div class="panel-footer-note">
-            <span id="panelFootLeft">Delta Lake · PySpark · Asset Bundles</span>
-            <a href="#architecture" style="color:var(--cyan);">Inspect real code →</a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Architecture & Real Code Lab -->
-    <section class="section" id="architecture">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Architecture &amp; Code Lab</span>
-          <h2 class="sec-title">How My Pipelines Handle Real Dirt &amp; Governance</h2>
-          <p class="sec-desc">Click through the 5 stages from <strong>RoutePulse</strong> (Databricks Serverless) and <strong>EV Sales Analytics</strong> (Microsoft Fabric) to inspect the actual ingestion, quarantine, SCD Type 2, metric view, and ontology logic.</p>
-        </div>
-
-        <div class="arch-shell reveal">
-          <div class="arch-tabs" role="tablist" aria-label="Pipeline stages">
-            <button type="button" class="arch-tab active" data-stage="ingest">
-              <strong>01. Incremental Load</strong>
-              <span>Auto Loader / ADF</span>
-            </button>
-            <button type="button" class="arch-tab" data-stage="quarantine">
-              <strong>02. Quarantine Pattern</strong>
-              <span>Non-Destructive DQ</span>
-            </button>
-            <button type="button" class="arch-tab" data-stage="scd2">
-              <strong>03. MERGE &amp; SCD Type 2</strong>
-              <span>Watermark + History</span>
-            </button>
-            <button type="button" class="arch-tab" data-stage="metrics">
-              <strong>04. Gold Metric Views</strong>
-              <span>YAML Single Truth</span>
-            </button>
-            <button type="button" class="arch-tab" data-stage="ontology">
-              <strong>05. Ontology &amp; Genie</strong>
-              <span>Unity / Fabric IQ</span>
-            </button>
-          </div>
-
-          <div class="arch-viewer">
-            <div class="arch-explain">
-              <div>
-                <h3 id="stageTitle">Incremental Cloud Ingestion</h3>
-                <p id="stageSummary"></p>
-                <ul class="arch-points" id="stagePoints"></ul>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; padding-top:12px; border-top:1px solid var(--border);">
-                <span id="stageStack" style="font-family:var(--font-mono); font-size:0.76rem; color:var(--cyan);"></span>
-                <a href="#playground" style="font-size:0.82rem; color:var(--teal); font-weight:600;">Run query in SQL Lab →</a>
-              </div>
-            </div>
-
-            <div class="code-box">
-              <div class="code-box-head">
-                <span id="stageFilename">src/02_bronze_autoloader.py</span>
-                <button type="button" class="copy-mini" id="copyStageCode">Copy snippet</button>
-              </div>
-              <pre class="code-pre"><code id="stageCode"></code></pre>
-            </div>
+          <div class="chapter-rail" role="tablist" aria-label="Architecture Timeline">
+            <button type="button" class="chapter-dot is-active" data-scroll-target="0" aria-label="Stage 1: Core"></button>
+            <button type="button" class="chapter-dot" data-scroll-target="0.28" aria-label="Stage 2: Bronze"></button>
+            <button type="button" class="chapter-dot" data-scroll-target="0.58" aria-label="Stage 3: Exploded Silver"></button>
+            <button type="button" class="chapter-dot" data-scroll-target="0.80" aria-label="Stage 4: Semantic Gold"></button>
+            <button type="button" class="chapter-dot" data-scroll-target="0.96" aria-label="Stage 5: Signal"></button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Flagship Projects -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Selected Work</span>
-          <h2 class="sec-title">End-to-End Engineering Projects</h2>
-          <p class="sec-desc">Focused on clean Medallion architecture, zero-trust Azure authentication, Delta Lake quality gates, semantic/ontology modeling, and practical AI automation.</p>
+    <!-- SECONDARY SHOWCASE INTRO (Exact match to "Technology. Redefined.") -->
+    <section id="architecture" class="intro-statement reveal-on-scroll">
+      <div class="container-narrow">
+        <h2 class="statement-title">
+          Architecture.<br /><span class="muted">Redefined.</span>
+        </h2>
+        <p class="statement-sub">
+          Explore the Lakehouse pipelines, zero-copy OneLake semantics, and autonomous AI engineering behind every project.
+        </p>
+      </div>
+    </section>
+
+    <!-- 50/50 BORDERLESS ASYMMETRIC SPLITS (Exact /technology layout — Zero boxes) -->
+    <section class="split-showcase" aria-label="Featured Engineering Systems">
+      <!-- Split 1: RoutePulse -->
+      <div class="split-band reveal-on-scroll">
+        <div class="split-copy">
+          <p class="split-kicker">Databricks Serverless · Unity Ontology</p>
+          <h3 class="split-title">RoutePulse.<br /><span class="muted">Serverless.</span></h3>
+          <p class="split-desc">
+            Incremental Auto Loader ingestion paired with Silver MERGE upserts, Quarantine routing for malformed records, SCD Type 2 history, Watermarking, Gold Metric Views, and Genie AI natural-language analytics.
+          </p>
+          <div class="split-actions">
+            <button type="button" class="link-btn" data-project="routepulse">Inspect Architecture ›</button>
+            <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">GitHub Profile ↗</a>
+          </div>
         </div>
-
-        <div class="filter-row reveal" role="group" aria-label="Filter projects by platform">
-          <button type="button" class="filter-btn active" data-filter="all">All Projects (6)</button>
-          <button type="button" class="filter-btn" data-filter="databricks">Databricks</button>
-          <button type="button" class="filter-btn" data-filter="fabric">Microsoft Fabric &amp; Azure</button>
-          <button type="button" class="filter-btn" data-filter="ai">AI &amp; Web Engineering</button>
+        <div class="split-visual">
+          <img src="assets/routepulse-exploded.jpg" alt="RoutePulse Databricks Serverless exploded hardware visualization" class="split-img parallax-img" loading="lazy" />
         </div>
+      </div>
 
-        <div class="projects-grid">
-          <!-- 1. RoutePulse -->
-          <article class="proj-card featured reveal" data-cat="databricks">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge done">COMPLETE · SERVERLESS</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">Databricks Free Edition</span>
-              </div>
-              <h3 class="proj-title">RoutePulse — Databricks Serverless Lakehouse</h3>
-              <p class="proj-desc">End-to-end logistics Medallion pipeline pairing Auto Loader incremental ingestion with Unity Catalog Metric Views, Unity Ontology semantics, Genie AI validation, and Asset Bundles CI/CD.</p>
-              <ul class="proj-highlights">
-                <li>Auto Loader (<code>cloudFiles</code>) with <code>addNewColumns</code> schema evolution &amp; <code>_rescued_data</code>.</li>
-                <li>Silver <code>MERGE</code> upserts, non-destructive <code>shipments_quarantine</code>, Window dedup, <strong>SCD Type 2</strong> partner hub history, and 2h watermark.</li>
-                <li>Gold Metric Views (<code>mv_shipment_metrics</code>, <code>mv_hub_metrics</code>) + <strong>Unity Ontology</strong> (4 Domains, 5 Knowledge Pages) tested before/after with <strong>Genie AI</strong>.</li>
-              </ul>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">Databricks Serverless</span>
-                <span class="tag">Auto Loader</span>
-                <span class="tag">Delta Lake</span>
-                <span class="tag">SCD Type 2</span>
-                <span class="tag">Unity Ontology</span>
-                <span class="tag">Genie AI</span>
-              </div>
-              <div class="proj-actions">
-                <a href="#architecture" class="btn btn-primary btn-sm">Inspect Code Stages</a>
-                <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Profile ↗</a>
-              </div>
-            </div>
-          </article>
+      <!-- Split 2: EV Sales Analytics Platform (Microsoft Fabric + Azure) -->
+      <div class="split-band split-band-reverse reveal-on-scroll">
+        <div class="split-copy">
+          <p class="split-kicker">Microsoft Fabric · Azure · In Progress</p>
+          <h3 class="split-title">Fabric IQ.<br /><span class="muted">Zero-Copy.</span></h3>
+          <p class="split-desc">
+            EV Sales Analytics Platform combining Azure Data Factory, Key Vault Managed Identity, ADLS Gen2, and OneLake Shortcuts to eliminate duplicate storage alongside PySpark window deduplication and Fabric IQ Ontology.
+          </p>
+          <div class="split-actions">
+            <button type="button" class="link-btn" data-project="ev-fabric">Inspect Architecture ›</button>
+            <a href="https://github.com/saigopal9666/azure-multitool-lakeflow-pipeline" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">Azure Repo ↗</a>
+            <a href="https://github.com/saigopal9666/microsoft-fabric-lowcode-medallion-pipeline" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">Fabric Repo ↗</a>
+          </div>
+        </div>
+        <div class="split-visual">
+          <img src="assets/fabric-layers.jpg" alt="Microsoft Fabric sapphire stacked compute plates 3D visualization" class="split-img parallax-img" loading="lazy" />
+        </div>
+      </div>
 
-          <!-- 2. EV Sales Analytics Platform (In Progress - honest) -->
-          <article class="proj-card featured reveal" data-cat="fabric">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge wip">IN PROGRESS · ACTIVE BUILD</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">Azure + Microsoft Fabric</span>
-              </div>
-              <h3 class="proj-title">EV Sales Analytics Platform (Fabric + IQ Ontology)</h3>
-              <p class="proj-desc">Designing a cloud Medallion platform for EV sales across Indian markets using password-less Azure Managed Identity authentication and zero-copy OneLake Shortcuts.</p>
-              <ul class="proj-highlights">
-                <li><strong>ADF &amp; Key Vault:</strong> Linked Services using Managed Identity to ADLS Gen2 (zero stored credentials).</li>
-                <li><strong>Bronze &amp; Silver (Active):</strong> Schema-enforced raw ingestion, PySpark window-function deduplication, and null/revenue validation.</li>
-                <li><strong>Semantic &amp; Planned:</strong> Modeling domain entities in <strong>Microsoft Fabric IQ Ontology</strong>; Gold Star Schema, Power BI Direct Lake, and Git CI/CD next.</li>
-              </ul>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">Microsoft Fabric</span>
-                <span class="tag">ADF</span>
-                <span class="tag">Key Vault MI</span>
-                <span class="tag">OneLake Shortcuts</span>
-                <span class="tag">Fabric IQ Ontology</span>
-              </div>
-              <div class="proj-actions">
-                <a href="#architecture" class="btn btn-primary btn-sm" onclick="selectStage('ontology')">View Ontology Design</a>
-                <a href="https://github.com/saigopal9666/azure-multitool-lakeflow-pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Azure Repo ↗</a>
-              </div>
-            </div>
-          </article>
+      <!-- Split 3: PySpark Retail Sales Medallion -->
+      <div class="split-band reveal-on-scroll">
+        <div class="split-copy">
+          <p class="split-kicker">PySpark · Delta Lake · Medallion</p>
+          <h3 class="split-title">Retail Core.<br /><span class="muted">Pure Medallion.</span></h3>
+          <p class="split-desc">
+            Three-tier Bronze, Silver, and Gold DataFrame pipeline transforming raw transactional sales datasets into analytical schemas built for reliable KPI consumption.
+          </p>
+          <div class="split-actions">
+            <button type="button" class="link-btn" data-project="retail">Inspect Architecture ›</button>
+            <a href="https://github.com/saigopal9666/pyspark-retail-sales-medallion" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">GitHub Repo ↗</a>
+            <a href="https://medium.com/p/a22e3f408d34" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">Medium Walkthrough ↗</a>
+          </div>
+        </div>
+        <div class="split-visual">
+          <img src="assets/medallion-rings.jpg" alt="Bronze Silver Gold concentric CNC ring 3D visualization" class="split-img parallax-img" loading="lazy" />
+        </div>
+      </div>
 
-          <!-- 3. Retail Sales PySpark Medallion -->
-          <article class="proj-card reveal" data-cat="fabric">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge done">COMPLETE · PUBLISHED</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">PySpark + Star Schema</span>
-              </div>
-              <h3 class="proj-title">Retail Sales Analytics — PySpark Medallion</h3>
-              <p class="proj-desc">Multi-layer batch lakehouse orchestrating retail transactions with explicit <code>StructType</code> schema binding, Window deduplication, and Gold analytical fact/dimension tables.</p>
-              <ul class="proj-highlights">
-                <li>Bronze schema validation separating corrupt rows cleanly instead of failing batch loads.</li>
-                <li>Gold dimensional modeling supporting executive sales, product, and customer reporting.</li>
-              </ul>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">PySpark</span>
-                <span class="tag">Delta Lake</span>
-                <span class="tag">Star Schema</span>
-                <span class="tag">Window Functions</span>
-              </div>
-              <div class="proj-actions">
-                <a href="https://github.com/saigopal9666/pyspark-retail-sales-medallion" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo ↗</a>
-                <a href="https://medium.com/p/a22e3f408d34" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Medium Walkthrough ↗</a>
-              </div>
-            </div>
-          </article>
+      <!-- Split 4: Jiddu Autonomous Voice AI -->
+      <div class="split-band split-band-reverse reveal-on-scroll">
+        <div class="split-copy">
+          <p class="split-kicker">Voice AI · Telugu &amp; English · Automation</p>
+          <h3 class="split-title">Jiddu.<br /><span class="muted">Autonomous AI.</span></h3>
+          <p class="split-desc">
+            Autonomous elderly care voice check-in system orchestrating Vapi outbound calls, Azure Speech-to-Text, GPT-4 replies, and Make.com webhooks into a structured Notion health log.
+          </p>
+          <div class="split-actions">
+            <button type="button" class="link-btn" data-project="jiddu">Inspect Architecture ›</button>
+            <a href="https://github.com/saigopal9666/Jiddu-voice-ai" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-muted">GitHub Repo ↗</a>
+          </div>
+        </div>
+        <div class="split-visual">
+          <img src="assets/jiddu-neural-core.jpg" alt="Jiddu autonomous voice AI exploded optical core visualization" class="split-img parallax-img" loading="lazy" />
+        </div>
+      </div>
 
-          <!-- 4. Fabric Low-Code Medallion + IQ Ontology -->
-          <article class="proj-card reveal" data-cat="fabric">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge done">COMPLETE · GIT SYNCED</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">Fabric Dataflow + Ontology</span>
-              </div>
-              <h3 class="proj-title">Enterprise E-Commerce Low-Code Fabric Lakehouse</h3>
-              <p class="proj-desc">Microsoft Fabric workspace combining Dataflow Gen2 (<code>df_silver_cleansing</code>, <code>df_gold_starschema</code>), orchestration pipelines, TMDL Semantic Models, and Fabric IQ Ontology (<code>Ontology agent</code>) tested with natural-language DAX insights.</p>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">Dataflow Gen2</span>
-                <span class="tag">Fabric Pipelines</span>
-                <span class="tag">TMDL</span>
-                <span class="tag">IQ Ontology Rules</span>
-              </div>
-              <div class="proj-actions">
-                <a href="https://github.com/saigopal9666/microsoft-fabric-lowcode-medallion-pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 5. Jiddu Voice AI -->
-          <article class="proj-card reveal" data-cat="ai">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge ai">AI AUTOMATION · TELUGU + EN</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">Serverless Webhooks</span>
-              </div>
-              <h3 class="proj-title">Jiddu — Autonomous Elderly Care Voice AI</h3>
-              <p class="proj-desc">Scheduled outbound voice check-ins in Telugu &amp; English for elderly parents using Vapi, Azure Speech-to-Text, GPT-4, and Make.com webhooks logging BP, glucose, and medication adherence into Notion.</p>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">Vapi</span>
-                <span class="tag">Azure STT</span>
-                <span class="tag">GPT-4</span>
-                <span class="tag">Make.com</span>
-                <span class="tag">Notion</span>
-              </div>
-              <div class="proj-actions">
-                <button type="button" class="btn btn-primary btn-sm" id="openJidduBtn">Simulate Call Flow ▶</button>
-                <a href="https://github.com/saigopal9666/Jiddu-voice-ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 6. Pushkaralu 2027 Trilingual Citizen Web App -->
-          <article class="proj-card reveal" data-cat="ai">
-            <div>
-              <div class="proj-top">
-                <span class="proj-badge ai">TRILINGUAL CIVIC WEB APP</span>
-                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-3);">Te / En / Hi + Leaflet</span>
-              </div>
-              <h3 class="proj-title">Godavari Pushkaralu 2027 Guide &amp; Family Locator</h3>
-              <p class="proj-desc">Mobile-first trilingual pilgrim portal (తెలుగు / English / हिंदी) with live festival countdown, interactive Rajamahendravaram ghat maps, offline checklist persistence, and a privacy-first Leaflet family group pin prototype (no phone numbers stored).</p>
-            </div>
-            <div>
-              <div class="tags-row" style="margin-bottom:14px;">
-                <span class="tag">HTML / CSS / JS</span>
-                <span class="tag">i18n (Te/En/Hi)</span>
-                <span class="tag">Leaflet Maps</span>
-                <span class="tag">Geolocation API</span>
-              </div>
-              <div class="proj-actions">
-                <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Profile ↗</a>
-              </div>
-            </div>
-          </article>
+      <!-- Minimal Hairline Web Engineering Mention: Godavari Pushkaralu 2027 -->
+      <div class="community-strip reveal-on-scroll">
+        <div class="community-strip-inner">
+          <div class="community-left">
+            <span class="split-kicker">Community Web Utility · In Development</span>
+            <h4>Godavari Pushkaralu 2027 Portal</h4>
+          </div>
+          <p class="community-summary">
+            Multi-page interactive pilgrim portal featuring live Leaflet GPS route tracking prototype and real-time countdown utility.
+          </p>
+          <button type="button" class="link-btn" data-project="pushkaralu">View Spec ›</button>
         </div>
       </div>
     </section>
 
-    <!-- SQL & PySpark Interactive Playground -->
-    <section class="section" id="playground">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Interactive Sandbox</span>
-          <h2 class="sec-title">Live SQL &amp; PySpark Pattern Simulator</h2>
-          <p class="sec-desc">Pick a real pipeline pattern below and click <strong>Run Simulation</strong> to see the sample transformation result.</p>
+    <!-- CREDENTIALS, EXPERIENCE & CAPABILITIES (Pure Apple Hairline Spec Matrix) -->
+    <section id="experience" class="specs-section reveal-on-scroll">
+      <div class="specs-container">
+        <div class="specs-header">
+          <h2 class="statement-title">Background.<br /><span class="muted">Verified.</span></h2>
+          <p class="statement-sub">Every timeline, credential, and technical deliverable stated accurately with zero inflation.</p>
         </div>
 
-        <div class="playground-box reveal">
-          <div class="pg-toolbar">
-            <div class="pg-presets" role="group" aria-label="Query presets">
-              <button type="button" class="pg-preset active" data-preset="dedup">Window Deduplication (SQL)</button>
-              <button type="button" class="pg-preset" data-preset="scd2">SCD Type 2 History (SQL)</button>
-              <button type="button" class="pg-preset" data-preset="quarantine">Quarantine Split (PySpark)</button>
-              <button type="button" class="pg-preset" data-preset="rto">Metric View RTO % (SQL)</button>
-            </div>
-            <button type="button" class="btn btn-primary btn-sm" id="runPgBtn">Run Simulation ▶</button>
+        <div class="specs-rows" role="list">
+          <div class="spec-row" role="listitem">
+            <div class="spec-term">2026 — Present</div>
+            <div class="spec-role">Freelance Data Engineer (Self-Directed Projects)</div>
+            <div class="spec-detail">Built end-to-end Lakehouse &amp; AI systems (RoutePulse Databricks Serverless, EV Sales Analytics on Microsoft Fabric &amp; ADF, Retail Medallion, and Jiddu Voice AI).</div>
           </div>
-          <div class="pg-grid">
-            <div class="pg-editor-wrap">
-              <textarea id="pgEditor" class="pg-editor" spellcheck="false" aria-label="SQL and PySpark query editor"></textarea>
-            </div>
-            <pre id="pgOutput" class="pg-output"></pre>
+
+          <div class="spec-row" role="listitem">
+            <div class="spec-term">2018 — 2020</div>
+            <div class="spec-role">Operations &amp; Data Coordinator · Financial Services</div>
+            <div class="spec-detail">Managed transactional databases, wrote operational SQL queries, and prepared recurring business performance reports for management review.</div>
+          </div>
+
+          <div class="spec-row" role="listitem">
+            <div class="spec-term">2014 — 2017</div>
+            <div class="spec-role">Master of Computer Applications (MCA) · JNTUK, India</div>
+            <div class="spec-detail">Officially recognized degree: Anabin <strong>H+</strong> institution &amp; <strong>A5</strong> equivalent (Consecutive Master) for international visa &amp; Blue Card eligibility.</div>
+          </div>
+
+          <div class="spec-row" role="listitem">
+            <div class="spec-term">Certification</div>
+            <div class="spec-role">Microsoft Certified: Fabric Data Engineer (DP-700 Candidate)</div>
+            <div class="spec-detail">Active DP-700 preparation focusing on Fabric Lakehouse, Spark, Real-Time Intelligence, CI/CD, and Power BI Direct Lake / DAX semantic modeling.</div>
+          </div>
+        </div>
+
+        <!-- 3-Column Pure Typography Stack & Free Downloads -->
+        <div class="capabilities-grid">
+          <div class="cap-col">
+            <h5>Lakehouse &amp; Compute</h5>
+            <ul>
+              <li>Databricks Serverless &amp; Auto Loader</li>
+              <li>Microsoft Fabric &amp; OneLake Shortcuts</li>
+              <li>Delta Lake (MERGE, Quarantine, SCD2)</li>
+              <li>Watermarking &amp; Schema Enforcement</li>
+              <li>PySpark DataFrames &amp; Window Functions</li>
+            </ul>
+          </div>
+
+          <div class="cap-col">
+            <h5>SQL, Cloud &amp; Semantics</h5>
+            <ul>
+              <li>SQL (T-SQL / ANSI SQL / Spark SQL)</li>
+              <li>Star Schema &amp; Gold Metric Views</li>
+              <li>Unity Ontology &amp; Fabric IQ Ontology</li>
+              <li>Genie AI Natural-Language Analytics</li>
+              <li>Azure Data Factory, ADLS Gen2 &amp; Key Vault MI</li>
+            </ul>
+          </div>
+
+          <div class="cap-col">
+            <h5>Writing &amp; Free SQL Study Bundles</h5>
+            <ul>
+              <li><a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer">3 Medium Technical Articles ↗</a></li>
+              <li><a href="downloads/SQL_100_Questions_Interview_Style.pdf" download>SQL 100 Interview Style (PDF) ↓</a></li>
+              <li><a href="downloads/SQL_100_Questions_Scenario_Style.pdf" download>SQL 100 Scenario Style (PDF) ↓</a></li>
+              <li><a href="downloads/SQL_Master_Interview_2_PDF_Bundle.zip" download>SQL Master 2-PDF Bundle (ZIP) ↓</a></li>
+              <li><a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf">Tailored Data Engineer CV (PDF) ↓</a></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills Matrix -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Capabilities</span>
-          <h2 class="sec-title">Technical Stack</h2>
-          <p class="sec-desc">Aligned accurately with my production project stack and current DP-700 study roadmap.</p>
+    <!-- FINAL CLOSING CTA -->
+    <section id="contact" class="finale-section reveal-on-scroll">
+      <div class="container-narrow">
+        <h2 class="finale-title">
+          Ready to<br /><span class="muted">Build at Scale.</span>
+        </h2>
+        <p class="finale-sub">
+          Based in Andhra Pradesh, India (IST) · Open to full-time roles and international relocation across India, Japan, Germany, Finland &amp; UK.
+        </p>
+
+        <div class="finale-actions">
+          <a href="resume.pdf" download="Sai_Gopal_Mayur_Malladi_CV.pdf" class="pill-cta pill-cta-lg">Download Resume (PDF)</a>
+          <a href="mailto:saigopalmayur@gmail.com" class="pill-outline">saigopalmayur@gmail.com</a>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <h3>Cloud &amp; Lakehouse</h3>
-            <div class="tags-row">
-              <span class="tag">Microsoft Fabric</span>
-              <span class="tag">OneLake &amp; Shortcuts</span>
-              <span class="tag">Databricks Serverless</span>
-              <span class="tag">Azure Data Factory</span>
-              <span class="tag">ADLS Gen2</span>
-              <span class="tag">Azure Key Vault</span>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <h3>Data Processing &amp; Delta</h3>
-            <div class="tags-row">
-              <span class="tag">PySpark DataFrames</span>
-              <span class="tag">Apache Spark</span>
-              <span class="tag">Delta Lake</span>
-              <span class="tag">Auto Loader (cloudFiles)</span>
-              <span class="tag">MERGE Upserts</span>
-              <span class="tag">Quarantine Pattern</span>
-              <span class="tag">SCD Type 2</span>
-              <span class="tag">Watermarking</span>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <h3>SQL &amp; Data Modeling</h3>
-            <div class="tags-row">
-              <span class="tag">T-SQL</span>
-              <span class="tag">ANSI SQL</span>
-              <span class="tag">Spark SQL</span>
-              <span class="tag">Star Schema Modeling</span>
-              <span class="tag">Window Functions</span>
-              <span class="tag">Gold Metric Views</span>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <h3>Semantic &amp; AI Layers</h3>
-            <div class="tags-row">
-              <span class="tag">Microsoft Fabric IQ Ontology</span>
-              <span class="tag">Unity Ontology</span>
-              <span class="tag">Databricks Genie AI</span>
-              <span class="tag">Vapi / Azure STT</span>
-              <span class="tag">GPT-4 / Make.com</span>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <h3>Governance &amp; Security</h3>
-            <div class="tags-row">
-              <span class="tag">Azure Managed Identity</span>
-              <span class="tag">Key Vault Linked Services</span>
-              <span class="tag">StructType Schema Binding</span>
-              <span class="tag">Delta CHECK Constraints</span>
-              <span class="tag">Git Workspace Sync</span>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <h3>Currently Learning</h3>
-            <div class="tags-row">
-              <span class="tag">DP-700 Exam Prep</span>
-              <span class="tag">Fabric CI/CD Pipelines</span>
-              <span class="tag">Power BI Direct Lake &amp; DAX</span>
-              <span class="tag">KQL (Eventhouse)</span>
-              <span class="tag">Japanese (Beginner)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience & Education -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Background</span>
-          <h2 class="sec-title">Experience, Education &amp; Credentials</h2>
-        </div>
-
-        <div class="exp-edu-grid">
-          <div class="timeline">
-            <div class="tl-card reveal">
-              <span class="tl-date">2026 — Present</span>
-              <h3>Freelance Data Engineer (Self-Directed Projects)</h3>
-              <p class="tl-org">Independent · Remote, India</p>
-              <ul class="proj-highlights">
-                <li>Built <strong>RoutePulse</strong> on Databricks Serverless (Auto Loader, Silver MERGE/Quarantine/SCD Type 2/Watermark, Gold Metric Views, Unity Ontology, Genie AI).</li>
-                <li>Developing <strong>EV Sales Analytics Platform</strong> using Azure Data Factory, Key Vault Managed Identity, OneLake Shortcuts, PySpark, and Microsoft Fabric IQ Ontology.</li>
-                <li>Publishing clear Data Engineering walkthroughs on Medium (<code>@saigopal_M</code>).</li>
-              </ul>
-            </div>
-
-            <div class="tl-card teal reveal">
-              <span class="tl-date">2018 — 2020</span>
-              <h3>Operations &amp; Data Coordinator</h3>
-              <p class="tl-org">Financial Services Operations · India</p>
-              <ul class="proj-highlights">
-                <li>Managed transactional databases and executed operational SQL queries supporting daily workflows.</li>
-                <li>Prepared recurring business performance reports for management review, improving operational metric visibility.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline">
-            <div class="tl-card amber reveal">
-              <span class="tl-date">2017 · Post-Graduate Degree</span>
-              <h3>Master of Computer Applications (MCA)</h3>
-              <p class="tl-org">Jawaharlal Nehru Technological University Kakinada (JNTUK), India</p>
-              <ul class="proj-highlights">
-                <li><strong>Germany Anabin Verified:</strong> Institution status <code>H+</code> (recognized since 2008) &amp; Degree <code>A5</code> (<em>Corresponds</em> / Magister / Master — consecutive) for EU Blue Card / Skilled immigration clarity.</li>
-              </ul>
-            </div>
-
-            <div class="tl-card reveal">
-              <span class="tl-date">Active Certification Target</span>
-              <h3>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</h3>
-              <p class="tl-org">Candidate in Active Preparation</p>
-              <ul class="proj-highlights">
-                <li>Focusing on Fabric Lakehouse ingestion, PySpark transformation, Direct Lake optimization, monitoring, and Git deployment workflows.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Writing & Free SQL Resources -->
-    <section class="section" id="writing">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Writing &amp; Community</span>
-          <h2 class="sec-title">Technical Articles &amp; Free Study Kits</h2>
-          <p class="sec-desc">Explaining Medallion lakehouses, PySpark mechanics, and 2026 data engineering shifts in clear, jargon-free analogies on Medium.</p>
-        </div>
-
-        <div class="writing-grid">
-          <article class="article-card reveal">
-            <div>
-              <span class="proj-badge">MARKET ANALYSIS</span>
-              <h3 class="proj-title" style="font-size:1.08rem;">Is AI Killing Data Analysts? Why 2026 Belongs to Modern Data Engineers</h3>
-              <p class="proj-desc" style="font-size:0.86rem;">Industry shift toward governed lakehouses, semantic layers, and why AI amplifies engineers who own reliable pipelines (citing verified Mordor Intelligence data).</p>
-            </div>
-            <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Read on Medium ↗</a>
-          </article>
-
-          <article class="article-card reveal">
-            <div>
-              <span class="proj-badge done">PYSPARK GUIDE</span>
-              <h3 class="proj-title" style="font-size:1.08rem;">How I Built an End-to-End Retail Data Pipeline using PySpark &amp; Medallion Architecture</h3>
-              <p class="proj-desc" style="font-size:0.86rem;">Step-by-step walkthrough covering schema validation, Bronze-Silver-Gold layering, and analytical Delta modeling.</p>
-            </div>
-            <a href="https://medium.com/p/a22e3f408d34" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Read Article ↗</a>
-          </article>
-
-          <article class="article-card reveal">
-            <div>
-              <span class="proj-badge ai">FOUNDATIONS</span>
-              <h3 class="proj-title" style="font-size:1.08rem;">3 Big Data Secrets Every Data Engineer Must Know</h3>
-              <p class="proj-desc" style="font-size:0.86rem;">Breaking down distributed processing, idempotent MERGE workflows, and partitioning concepts using everyday real-world analogies.</p>
-            </div>
-            <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Read on Medium ↗</a>
-          </article>
-        </div>
-
-        <div class="resources-strip reveal">
-          <div>
-            <strong style="display:block;font-size:1.05rem;">Free SQL Interview Study Bundle (No Sign-Up)</strong>
-            <span style="color:var(--text-3);font-size:0.88rem;">100 Core SQL Interview Questions &amp; 100 Business Scenario Solutions compiled for aspiring Data Engineers.</span>
-          </div>
-          <div class="resources-links">
-            <a href="downloads/SQL_100_Questions_Interview_Style.pdf" download class="btn btn-ghost btn-sm">Core SQL PDF ↓</a>
-            <a href="downloads/SQL_100_Questions_Scenario_Style.pdf" download class="btn btn-ghost btn-sm">Scenario SQL PDF ↓</a>
-            <a href="downloads/SQL_Master_Interview_2_PDF_Bundle.zip" download class="btn btn-primary btn-sm">Download Both (ZIP) ↓</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Contact</span>
-          <h2 class="sec-title">Let's Connect</h2>
-          <p class="sec-desc">Actively interviewing for entry-level / junior / associate Data Engineer, Microsoft Fabric, Databricks, and Analytics Engineer roles.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-cards reveal">
-            <div class="contact-item">
-              <div>
-                <small>Direct Email</small>
-                <strong>saigopalmayur@gmail.com</strong>
-              </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <button type="button" class="btn btn-ghost btn-sm" id="copyEmailBtn">Copy Email</button>
-                <a href="mailto:saigopalmayur@gmail.com" class="btn btn-secondary btn-sm">Send Email ↗</a>
-              </div>
-            </div>
-
-            <div class="contact-item">
-              <div>
-                <small>GitHub</small>
-                <strong>github.com/saigopal9666</strong>
-              </div>
-              <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open GitHub ↗</a>
-            </div>
-
-            <div class="contact-item">
-              <div>
-                <small>Technical Blog (Medium)</small>
-                <strong>medium.com/@saigopal_M</strong>
-              </div>
-              <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Read Articles ↗</a>
-            </div>
-
-            <div class="contact-item">
-              <div>
-                <small>Location &amp; Mobility</small>
-                <strong>India (Authorized · Immediate) · Open to Visa-Sponsored Relocation (JP / DE H+ A5 / UK / FI / NL)</strong>
-              </div>
-            </div>
-          </div>
-
-          <form class="contact-form reveal" id="contactForm">
-            <strong style="font-size:1.05rem;">Quick Recruiter Message</strong>
-            <p style="font-size:0.84rem;color:var(--text-3);">Opens your email client pre-addressed to <code style="color:var(--cyan);">saigopalmayur@gmail.com</code> — zero third-party trackers.</p>
-            <input type="text" id="msgName" class="field" placeholder="Your Name / Company" required />
-            <input type="text" id="msgRole" class="field" placeholder="Role or Subject (e.g. Junior Data Engineer — Bangalore)" required />
-            <textarea id="msgBody" class="field" rows="4" placeholder="Write your message..." required></textarea>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;">
-              <button type="submit" class="btn btn-primary">Open Email Draft ↗</button>
-              <button type="button" class="btn btn-ghost" id="copyMsgBtn">Copy Message</button>
-            </div>
-          </form>
+        <div class="finale-links">
+          <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+          <a href="https://saigopal-mayur.vercel.app" target="_blank" rel="noopener noreferrer">saigopal-mayur.vercel.app</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-wrap">
-      <span>© 2026 Sai Gopal Mayur Malladi · Data Engineer</span>
-      <div style="display:flex;gap:18px;flex-wrap:wrap;">
-        <a href="https://saigopal-mayur.vercel.app" style="color:var(--cyan);">saigopal-mayur.vercel.app</a>
-        <a href="https://github.com/saigopal9666" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://medium.com/@saigopal_M" target="_blank" rel="noopener noreferrer">Medium</a>
-        <a href="mailto:saigopalmayur@gmail.com">Email</a>
-      </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Sai Gopal Mayur Malladi</span>
+      <span>Data Engineer · Databricks · Microsoft Fabric · Azure</span>
     </div>
   </footer>
 
-  <!-- Jiddu Voice AI Call Flow Modal -->
-  <div class="modal-backdrop" id="jidduModal" role="dialog" aria-modal="true" aria-labelledby="jidduModalTitle">
-    <div class="modal-box">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <h3 id="jidduModalTitle" style="font-size:1.12rem;">Jiddu — Voice Check-In Pipeline</h3>
-        <button type="button" id="closeJidduBtn" class="btn btn-ghost btn-sm">Close</button>
+  <!-- MINIMAL APPLE TRANSLUCENT ARCHITECTURE INSPECTOR DRAWER -->
+  <div class="inspector-backdrop" id="inspector-backdrop" aria-hidden="true">
+    <div class="inspector-sheet" role="dialog" aria-modal="true" aria-labelledby="inspector-title">
+      <button type="button" class="inspector-close" id="inspector-close" aria-label="Close inspector">✕</button>
+      <p class="inspector-kicker" id="inspector-kicker"></p>
+      <h3 class="inspector-title" id="inspector-title"></h3>
+      <p class="inspector-summary" id="inspector-summary"></p>
+
+      <div class="inspector-meta" id="inspector-meta"></div>
+
+      <div class="inspector-code-wrap" id="inspector-code-wrap">
+        <div class="inspector-code-head">
+          <span id="inspector-code-label">Pipeline Pattern</span>
+          <button type="button" class="copy-code-btn" id="copy-code-btn">Copy</button>
+        </div>
+        <pre><code id="inspector-code"></code></pre>
       </div>
-      <p style="font-size:0.84rem;color:var(--text-3);margin-top:6px;">Simulated Vapi + Azure STT + GPT-4 + Make.com webhook log to Notion.</p>
-      <div class="jiddu-log" id="jidduLog"></div>
-      <div style="display:flex;justify-content:flex-end;gap:10px;">
-        <button type="button" id="replayJidduBtn" class="btn btn-primary btn-sm">Replay Pipeline ▶</button>
-      </div>
+
+      <div class="inspector-links" id="inspector-links"></div>
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
-
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
